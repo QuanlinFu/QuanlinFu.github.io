@@ -10,8 +10,8 @@ header:
       url: "/portfolio/"
 excerpt: "Quanlin Fu is a Mechanical Engineering and Mathematics student at Vanderbilt University with a minor in Digital Fabrication. His interests span CAD design, 3D printing, and CNC machining."
 feature_row:
-  - image_path: /assets/projects/ultrasound-probe-holder/holders.jpg
-    alt: "CAD rendering of the large and small ultrasound probe holders"
+  - image_path: /assets/projects/ultrasound-probe-holder/printed-pair.jpg
+    alt: "Two white 3D-printed ultrasound probe holders with black straps and lined cuffs"
     title: "Ultrasound Probe Holder"
     excerpt: "CHBE 4200: two one-piece holders shaped around a hand scan and two ultrasound probes."
     url: "/projects/ultrasound-probe-holder/"
@@ -47,5 +47,12 @@ feature_row:
     url: "/projects/syringe-pump/"
     btn_label: "View project"
 ---
+
+<style>
+  .feature__item img[src$="/ultrasound-probe-holder/printed-pair.jpg"] {
+    aspect-ratio: 1.05;
+    object-fit: cover;
+  }
+</style>
 
 {% include feature_row %}
