@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Ultrasound probe holders</title>
+  <style>
+    :root { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #253a38; background: #f5f8f7; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    .viewer { position: relative; display: flex; flex-direction: column; min-height: 400px; height: 100vh; overflow: hidden; }
+    header { display: flex; gap: 12px; align-items: center; padding: 17px 20px 5px; }
+    header { flex-wrap: wrap; justify-content: space-around; }
+    header nav { display: flex; gap: 4px; }
+    header a { padding: 12px; border-radius: 8px; font-size: 13px; color: #205a53; font-weight: 650; text-decoration: none; }
+    header a:hover { background: #e6f2ee; }
+    header a[aria-current] { background: #007f78; color: white; }
+    .tag { color: #426c65; font-size: 11px; text-transform: uppercase; letter-spacing: .09em; }
+    .stage { position: relative; flex: 1; min-height: 220px; }
+    canvas { display: block; width: 100%; height: 100%; position: absolute; inset: 0; touch-action: none; cursor: grab; }
+    canvas.dragging { cursor: grabbing; }
+    canvas:focus-visible { outline: 3px solid #007f78; outline-offset: -5px; border-radius: 8px; }
+    .status { position: absolute; inset: 0; display: grid; place-content: center; padding: 25px; text-align: center; pointer-events: none; font-size: 14px; line-height: 1.6; }
+    .status[hidden] { display: none; }
+    .controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 7px; padding: 6px 14px; }
+    button, .download { min-height: 44px; border: 1px solid #c9dad5; border-radius: 8px; padding: 9px 13px; background: #fff; color: #205a53; font: inherit; font-size: 12px; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-flex; justify-content: center; align-items: center; }
+    button.icon { min-width: 44px; font-size: 19px; padding: 5px 10px; }
+    button:hover, .download:hover { background: #e6f2ee; border-color: #007f78; }
+    button:focus-visible, a:focus-visible { outline: 3px solid #007f78; outline-offset: 3px; }
+    button:disabled { opacity: .42; cursor: default; }
+    .download { background: #007f78; color: #fff; border-color: #007f78; }
+    .download:hover { background: #00635d; color: #fff; }
+    footer { text-align: center; padding: 5px 16px 14px; }
+    .help { margin: 4px 0 0; font-size: 11px; line-height: 1.5; color: #536d67; }
+    @media (max-width: 430px) {
+      header { padding: 14px 14px 4px; }
+      .tag { font-size: 10px; }
+      .controls { gap: 5px; padding-inline: 8px; }
+      button, .download { padding-inline: 9px; }
+      button.icon { min-width: 40px; }
+      .help { max-width: 300px; margin-inline: auto; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <main class="viewer" aria-label="STL model viewer">
+    <header>
+      <nav aria-label="Probe size">
+        <a href="?probe=large" id="large" aria-current="page">Large probe</a>
+        <a href="?probe=small" id="small">Small probe</a>
+      </nav>
+      <span class="tag" id="size">107.3 × 189.5 × 32.4 mm</span>
+    </header>
+    <div class="stage">
+      <canvas id="model" data-angle="1.12" tabindex="0" role="application" aria-label="Interactive 3D model of the large probe holder. Use arrow keys to rotate, plus and minus to zoom, R to reset, and T for top view." aria-describedby="help"></canvas>
+      <div id="status" class="status" role="status" aria-live="polite">Loading the model…</div>
+    </div>
+    <nav class="controls" aria-label="Model view controls">
+      <button class="icon" data-action="left" aria-label="Rotate model left" title="Rotate left" disabled>↶</button>
+      <button class="icon" data-action="right" aria-label="Rotate model right" title="Rotate right" disabled>↷</button>
+      <button class="icon" data-action="in" aria-label="Zoom in" title="Zoom in" disabled>+</button>
+      <button class="icon" data-action="out" aria-label="Zoom out" title="Zoom out" disabled>−</button>
+      <button data-action="top" disabled>Top view</button>
+      <button data-action="reset" disabled>Reset</button>
+      <a class="download" href="large.stl" download>Download STL</a>
+    </nav>
+    <footer>
+      <p class="help" id="help">Drag to rotate · Pinch to zoom</p>
+    </footer>
+  </main>
+  <script>
+    if (new URLSearchParams(location.search).get("probe") === "small") {
+      document.getElementById("large").removeAttribute("aria-current");
+      document.getElementById("small").setAttribute("aria-current", "page");
+      document.getElementById("size").textContent = "97.8 × 199.5 × 32.4 mm";
+      document.querySelector(".download").href = "small.stl";
+      const canvas = document.getElementById("model");
+      canvas.setAttribute("aria-label", canvas.getAttribute("aria-label").replace("large", "small"));
+    }
+  </script>
+  <script src="../multimaterial-pliers/model-viewer.js?holder=1" defer></script>
+</body>
+</html>
