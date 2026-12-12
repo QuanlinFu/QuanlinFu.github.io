@@ -21,6 +21,17 @@ classes: wide
 ## Projects {#projects}
 
 <div class="portfolio-grid">
+  <a class="portfolio-card portfolio-card--link" href="{{ '/projects/ultrasound-probe-holder/' | relative_url }}">
+    <img src="{{ '/assets/projects/ultrasound-probe-holder/holders.jpg' | relative_url }}" alt="CAD rendering of two curved probe holders with openings for straps" loading="lazy">
+    <p class="portfolio-card__number">06 · CHBE 4200</p>
+    <h3>Ultrasound Probe Holder</h3>
+    <p>Two one-piece holders that position an ultrasound probe close to an ER nurse’s palm. Each cradle follows the shape of its own probe.</p>
+    <ul class="portfolio-tags" aria-label="Project skills">
+      <li>Hybrid Modeling</li><li>Autodesk Fusion</li><li>3D Printing</li>
+    </ul>
+    <span class="portfolio-card__cta">View project <span aria-hidden="true">→</span></span>
+  </a>
+
   <a class="portfolio-card portfolio-card--link" href="{{ '/projects/multimaterial-pliers/' | relative_url }}">
     <img src="{{ '/assets/projects/multimaterial-pliers/pliers-overview.jpg' | relative_url }}" alt="Multi-material pliers with black lattice handles and a pale central element" loading="lazy">
     <p class="portfolio-card__number">05 · CHBE 4200</p>
