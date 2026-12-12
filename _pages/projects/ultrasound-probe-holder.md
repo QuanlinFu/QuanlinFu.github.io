@@ -3,38 +3,47 @@ title: "Ultrasound Probe Holder"
 layout: single
 permalink: /projects/ultrasound-probe-holder/
 classes: wide
-excerpt: "Two one-piece cradles fit different ultrasound probes close to an ER nurse’s palm."
+excerpt: "I printed two ultrasound probe holders for Ellie, an ER nurse. Each fits a different probe and uses the same forearm cuff."
 header:
-  teaser: /assets/projects/ultrasound-probe-holder/holders.jpg
+  teaser: /assets/projects/ultrasound-probe-holder/printed-pair.jpg
 ---
 
 <p class="project-back"><a href="{{ '/portfolio/' | relative_url }}">← Back to portfolio</a></p>
 
 <div class="project-hero">
-  <img src="{{ '/assets/projects/ultrasound-probe-holder/holders.jpg' | relative_url }}" alt="CAD rendering of the wide teal holder and the longer, narrower blue holder, each with four pairs of strap slots" width="1680" height="1260" style="height:auto" fetchpriority="high">
+  <a href="{{ '/assets/projects/ultrasound-probe-holder/printed-pair.jpg' | relative_url }}">
+    <img src="{{ '/assets/projects/ultrasound-probe-holder/printed-pair.jpg' | relative_url }}" alt="Two white printed holders with different gray probe shapes strapped into the cradles and black liners inside the cuffs" width="3024" height="4032" style="display:block;height:auto;max-height:none;aspect-ratio:1;object-fit:cover" fetchpriority="high">
+  </a>
   <div>
     <p class="portfolio-kicker">CHBE 4200 · Digital Fabrication</p>
     <h2>Keeping the probe close to the palm</h2>
-    <p>Ellie uses two ultrasound probes. Each has its own printed cradle, with the same forearm fit and strap layout.</p>
+    <p>I printed a separate cradle for each of Ellie’s two ultrasound probes. Both use the same lined cuff and adjustable forearm bands.</p>
     <ul class="portfolio-tags"><li>Hybrid Modeling</li><li>Autodesk Fusion</li><li>3D Printing</li></ul>
   </div>
 </div>
 
 <nav class="portfolio-nav" aria-label="Project sections">
-  <a href="#fit">Fit</a><a href="#models">3D models</a><a href="#design">Design</a><a href="#testing">Testing</a><a href="#materials">Materials</a>
+  <a href="#fit">Fitting</a><a href="#models">3D models</a><a href="#design">Design</a><a href="#testing">Testing</a><a href="#materials">Materials</a>
 </nav>
 
-## Working with Ellie’s wrist motion {#fit}
+## Fitting the holder with Ellie {#fit}
 
-Ellie, an emergency room nurse, uses tape to hold an ultrasound probe against her hand. The probe gradually shifts as she works, especially when she presses down. She also pointed out how the tape looks to a patient. She wanted a holder that looked like it belonged with the rest of her equipment.
+Ellie, an emergency room nurse, used tape to hold an ultrasound probe against her hand. The probe would gradually shift as she worked, especially when she pressed down. She also wanted something that looked like it belonged with the rest of her equipment when she walked into a patient’s room.
 
-Ellie has good wrist mobility, so I wanted her to be able to aim the scanning face by moving her wrist. I started with the position of that face and worked back toward her forearm. Keeping the grip close to her palm meant I could leave the scanning end exposed without putting a bracket between the probe and the patient.
+<figure class="project-media">
+  <a href="{{ '/assets/projects/ultrasound-probe-holder/fitting.jpg' | relative_url }}" style="display:block;width:100%">
+    <img src="{{ '/assets/projects/ultrasound-probe-holder/fitting.jpg' | relative_url }}" alt="Ellie wearing the white holder with two gray bands around her forearm and two black straps securing the probe beside her palm" width="4032" height="3024" style="display:block;height:auto;aspect-ratio:2.1;object-fit:cover;object-position:50% 38%;margin-bottom:0" decoding="async">
+  </a>
+  <figcaption>Ellie trying on the printed holder. The gray bands adjust the cuff independently of the black straps around the probe.</figcaption>
+</figure>
+
+When Ellie tried on the holder, the grip sat alongside her palm and the scanning end extended beyond her hand. The curve in the white shell brought the grip in close while leaving room for her hand beside it. I could see one detail I had missed in CAD. The free ends of the gray bands stood up above her forearm. I would add a sliding loop to each band to tuck those ends flat.
 
 ## Two probes, two cradles {#models}
 
 <iframe title="Interactive CAD models of the large and small ultrasound probe holders" src="{{ '/assets/projects/ultrasound-probe-holder/viewer.html' | relative_url }}" width="900" height="520" style="display:block;width:100%;height:520px;border:1px solid #c8dbd7;border-radius:.5rem;background:#f5f8f7" loading="lazy"></iframe>
 
-The smaller probe actually needed the longer holder. Its narrow grip extends farther toward the cable, so shrinking the large cradle would have put the end wall in the way. I kept the forearm section the same and gave the smaller grip another 10 mm of length.
+The smaller probe needed the longer holder. Its narrow grip extends farther toward the cable, so shrinking the large cradle would have put the end wall in the way. I kept the forearm section the same and gave the smaller grip another 10 mm of length.
 
 ## Building the fit in Fusion {#design}
 
@@ -44,7 +53,7 @@ I modeled two types of straps in the assembly. For the forearm band, the slot ed
 
 An earlier version connected the cuff and cradle with a diagonal rib. That left very little of the part resting on the print bed. I replaced the rib with a continuous flat base that runs the length of the holder. Each shell prints in one piece and needs no screws. The opening at the tip leaves the scanning face clear.
 
-## Checking the fit and retention {#testing}
+## Checking clearance and grip {#testing}
 
 The first interference check caught a high spot where the rim passed under the palm. I lowered that edge and opened up the cable end of the smaller cradle. In the revised assembly, the closest distance between the hand scan and either shell was about 2.1 mm.
 
@@ -53,12 +62,12 @@ The first interference check caught a high spot where the rim passed under the p
 | Hand to probe | 8.67 mm | 9.38 mm |
 | Cradle to probe | 0.32 mm | 0.60 mm |
 
-I moved each seated probe 5 mm forward and then 5 mm back from its starting position. In both directions the probe intersected the cradle wall. When I lifted each probe straight up, it cleared the walls at 2, 8 and 20 mm. That difference explains why I kept two straps across the grip. The curved seat limits sliding along the holder, while the straps hold both ends down.
+In Fusion, I moved each probe 5 mm forward from its seated position, then tested a 5 mm shift in the opposite direction. Both shifts put the probe through the cradle wall. Lifting the probe straight up by 2, 8 or 20 mm produced no interference. That difference explains the two black straps on each print. The contoured seat resists sliding along the holder, and the straps keep the grip from lifting out at either end.
 
-The question for the plaster hand is how much each probe moves under pressure. I would mark the grip at the rim, press on the scanning face and check whether the mark shifts or one end lifts. The fixed cradle also ties the probe angle to the forearm. If that makes it difficult to follow the curve of an arm, I would try a short pivot near the scanning face and repeat the same test.
+My next test would measure movement under pressure. With each holder mounted on the plaster hand, I would mark the grip at the rim, press on the scanning face and measure any shift in the mark. I would also check whether the opposite end lifts. Ellie has good wrist mobility, but the fixed cradle ties the probe angle to her forearm. If that makes it difficult to follow the curve of a patient’s arm, I would try a short pivot near the scanning face and repeat the same test.
 
 ## Skin contact and cleaning {#materials}
 
-I would use smooth, removable silicone bands against the forearm and keep the hook-and-loop closures on the probe side, away from the skin. The slots and the textured closures are the first places I would check for trapped gel. I would also round and smooth the printed edges that come close to the wrist.
+I lined the inside of both printed cuffs so the forearm rests against the liner. The hook-and-loop straps sit on the probe side, away from the skin. For the next version, I would use a removable silicone liner with a smooth surface. That would let me lift it out to clean the cuff and inspect the edges, strap slots and textured closures for trapped gel.
 
-Before choosing a final material for the shell, I would compare printed samples and silicone strips using the germicidal wipes Ellie uses at work. I would follow the wipe’s contact time and check for cracking, tackiness and changes in strap tension after repeated cleaning. I would also verify the material supplier’s skin contact guidance for the finished part.
+Before choosing a final material for the shell, I would test printed samples, the liner and the bands with the germicidal wipes Ellie uses at work. I would follow the contact time on the label and check for cracking, tackiness and changes in strap tension after repeated cleaning. I would also verify the supplier’s skin contact guidance for the finished liner and bands.
