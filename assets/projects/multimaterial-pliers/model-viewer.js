@@ -10,7 +10,8 @@
   let program;
   let count = 0;
   let modelPositions;
-  let azimuth = 0.3;
+  const initialAngle = Number(canvas.dataset.angle || 0.3);
+  let azimuth = initialAngle;
   let elevation = 0.78;
   let zoom = 1;
   const pointers = new Map();
@@ -140,7 +141,7 @@
     if (name === "in") adjustZoom(0.82);
     if (name === "out") adjustZoom(1 / 0.82);
     if (name === "top") { azimuth = 0; elevation = 1.55; requestDraw(); }
-    if (name === "reset") { azimuth = 0.3; elevation = 0.78; zoom = 1; requestDraw(); }
+    if (name === "reset") { azimuth = initialAngle; elevation = 0.78; zoom = 1; requestDraw(); }
   }
   buttons.forEach(button => button.addEventListener("click", () => action(button.dataset.action)));
   canvas.addEventListener("keydown", event => {
@@ -225,7 +226,7 @@
       if (!gl.getProgramParameter(program, gl.LINK_STATUS)) throw new Error("WebGL program unavailable");
       gl.useProgram(program);
       gl.enable(gl.DEPTH_TEST);
-      const response = await fetch("multimaterial_final.stl");
+      const response = await fetch(document.querySelector("a.download").href);
       if (!response.ok) throw new Error("STL file unavailable");
       const mesh = parseSTL(await response.arrayBuffer());
       modelPositions = mesh.positions;
