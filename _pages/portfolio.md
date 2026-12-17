@@ -21,6 +21,17 @@ classes: wide
 ## Projects {#projects}
 
 <div class="portfolio-grid">
+  <a class="portfolio-card portfolio-card--link" href="{{ '/projects/sls-truck/' | relative_url }}">
+    <img src="{{ '/assets/projects/sls-truck/assy.jpg' | relative_url }}" alt="Orange longboard wheels and a belt drive mounted on the generative hanger" loading="lazy">
+    <p class="portfolio-card__number">07 · CHBE 4200</p>
+    <h3>Generative Longboard Truck</h3>
+    <p>A single hanger carries the wheels and motor. I compared aluminum and stainless steel designs, then adapted the lighter one for a nylon fit check.</p>
+    <ul class="portfolio-tags" aria-label="Project skills">
+      <li>Generative Design</li><li>Autodesk Fusion</li><li>Powder Bed Fusion</li>
+    </ul>
+    <span class="portfolio-card__cta">View project <span aria-hidden="true">→</span></span>
+  </a>
+
   <a class="portfolio-card portfolio-card--link" href="{{ '/projects/ultrasound-probe-holder/' | relative_url }}">
     <img src="{{ '/assets/projects/ultrasound-probe-holder/holders.jpg' | relative_url }}" alt="CAD rendering of two curved probe holders with openings for straps" loading="lazy">
     <p class="portfolio-card__number">06 · CHBE 4200</p>
