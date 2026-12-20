@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 594" width="1200" height="594" role="img" aria-labelledby="t desc">
+<title id="t">Pinched flow channel dimensions</title>
+<desc id="desc">A 75 by 25 mm chip with two equal inlet arms, one centered pinch, an enhancing path above a curved divider, a sink below it and three exits.</desc>
+<rect width="1200" height="594" fill="#f1f6f6"/>
+<g font-family="Arial,sans-serif" fill="#193f50">
+<g font-weight="bold" font-size="20" letter-spacing="2"><text x="45" y="45">CHANNEL PLAN</text><text x="1155" y="45" text-anchor="end">DIMENSIONS IN mm</text></g>
+<rect x="150" y="160" width="900" height="300" rx="1" fill="white" stroke="#9bb3b8" stroke-width="2"/>
+<path d="M348.0000 304.0000 A51.94113 51.94113 0 0 1 311.2721 288.7868 L261.2132 238.7279 A63.94113 63.94113 0 0 0 216.0000 220.0000 A6.00000 6.00000 0 0 0 216.0000 232.0000 A51.94113 51.94113 0 0 1 252.7279 247.2132 L302.7868 297.2721 A63.94113 63.94113 0 0 0 312.1868 305.0294 A6.00000 6.00000 0 0 1 312.1868 314.9706 A63.94113 63.94113 0 0 0 302.7868 322.7279 L252.7279 372.7868 A51.94113 51.94113 0 0 1 216.0000 388.0000 A6.00000 6.00000 0 0 0 216.0000 400.0000 A63.94113 63.94113 0 0 0 261.2132 381.2721 L311.2721 331.2132 A51.94113 51.94113 0 0 1 348.0000 316.0000 C360.0000 316.0000 372.0000 312.4000 384.0000 312.4000 L408.0000 312.4000 C439.2000 312.4000 472.8000 400.0000 504.0000 400.0000 L894.0000 400.0000 C924.0000 400.0000 954.0000 370.0000 984.0000 370.0000 A6.00000 6.00000 0 0 0 984.0000 358.0000 C954.0000 358.0000 924.0000 328.0000 894.0000 328.0000 A18.00000 18.00000 0 0 1 894.0000 292.0000 C924.0000 292.0000 954.0000 281.8000 984.0000 281.8000 A6.00000 6.00000 0 0 0 984.0000 269.8000 C951.0000 269.8000 918.0000 259.6000 885.0000 259.6000 A9.00000 9.00000 0 0 1 885.0000 241.6000 C918.0000 241.6000 951.0000 233.8000 984.0000 233.8000 A6.00000 6.00000 0 0 0 984.0000 221.8000 C951.0000 221.8000 918.0000 220.0000 885.0000 220.0000 L504.0000 220.0000 C472.8000 220.0000 439.2000 307.6000 408.0000 307.6000 L384.0000 307.6000 C372.0000 307.6000 360.0000 304.0000 348.0000 304.0000Z M513.0000 258.4000 C543.0000 258.4000 570.0000 233.2000 600.0000 233.2000 L744.0000 233.2000 C768.0000 233.2000 792.0000 292.0000 816.0000 292.0000 A36.00000 18.00000 0 0 1 816.0000 328.0000 L600.0000 328.0000 C570.0000 328.0000 543.0000 276.4000 513.0000 276.4000 A9.00000 9.00000 0 0 1 513.0000 258.4000Z" fill="#aadbd7" fill-rule="evenodd" stroke="#145b62" stroke-width="1.7"/>
+<g stroke="#a1420c" stroke-width="1.8" fill="none">
+<path d="M271 258V128H65 M396 307V128H302 M665 224V128H562 M864 299V128H828"/>
+<path d="M215 235l-55 21H42 M215 385l-55 16H42 M993 228H1150 M993 276H1150 M993 364H1150"/>
+<path d="M408 319V424 M504 274V424 M408 417H504 M852 310h24 M852 302v16 M876 302v16"/>
+<path d="M150 476v36 M1050 476v36 M150 501h900 M132 160H98 M132 460H98 M108 160V213 M108 290V363 M108 426V460" stroke="#829ca3"/>
+</g>
+<g fill="#a1420c"><circle cx="216" cy="226" r="6.2"/><circle cx="216" cy="394" r="6.2"/><circle cx="984" cy="227.8" r="6.2"/><circle cx="984" cy="275.8" r="6.2"/><circle cx="984" cy="364.0" r="6.2"/></g>
+<g font-size="21" font-weight="bold">
+<text x="65" y="115">1.00 arms</text><text x="302" y="115">0.40 × 2.00 pinch</text><text x="562" y="115">1.10 throat</text><text x="828" y="115">2.00 shared gap</text>
+<text x="41" y="247">Sample</text><text x="41" y="392">Buffer</text>
+<text x="1080" y="219">Small</text><text x="1080" y="267">Large</text><text x="1080" y="355">Buffer</text>
+<text x="456" y="445" text-anchor="middle">8.00</text><text x="600" y="528" text-anchor="middle">75.00</text><text x="96" y="327" transform="rotate(-90 96 327)" text-anchor="middle">25.00</text>
+</g>
+<g font-size="19" fill="#184851">
+<text x="671" y="273" text-anchor="middle">Divider</text><text x="671" y="374" text-anchor="middle">Sink</text>
+<text x="45" y="568">Channel depth  0.20</text><text x="600" y="568" text-anchor="middle">Broad section  15.00</text>
+<text x="1155" y="568" text-anchor="end">5 × Ø1.00 ports</text></g></g></svg>
