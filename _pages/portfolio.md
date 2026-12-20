@@ -21,6 +21,17 @@ classes: wide
 ## Projects {#projects}
 
 <div class="portfolio-grid">
+  <a class="portfolio-card portfolio-card--link" href="{{ '/projects/pinched-flow/' | relative_url }}">
+    <img src="{{ '/assets/projects/pinched-flow/mold.jpg' | relative_url }}" alt="Microfluidic mold with a centered Y inlet and a curved divider" loading="lazy">
+    <p class="portfolio-card__number">08 · CHBE 4200</p>
+    <h3>Pinched Flow Fractionation</h3>
+    <p>A 0.40 mm pinch and a curved divider guide two sizes of polyethylene beads toward separate outlets on a 25 × 75 mm chip.</p>
+    <ul class="portfolio-tags" aria-label="Project skills">
+      <li>Microfluidics</li><li>Autodesk Fusion</li><li>Resin Printing</li>
+    </ul>
+    <span class="portfolio-card__cta">View project <span aria-hidden="true">→</span></span>
+  </a>
+
   <a class="portfolio-card portfolio-card--link" href="{{ '/projects/sls-truck/' | relative_url }}">
     <img src="{{ '/assets/projects/sls-truck/assy.jpg' | relative_url }}" alt="Orange longboard wheels and a belt drive mounted on the generative hanger" loading="lazy">
     <p class="portfolio-card__number">07 · CHBE 4200</p>
